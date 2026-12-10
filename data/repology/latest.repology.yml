@@ -13,10 +13,21 @@
 - repo: homebrew
   srcname: obscura
   visiblename: obscura
-  version: 0.2.7
+  version: 0.2.8
   origversion: null
   status: newest
   summary: Headless browser for AI agents and web scraping
+- repo: nix_stable_26_11
+  srcname: obscura
+  visiblename: obscura
+  version: 0.2.2
+  origversion: null
+  status: outdated
+  summary: Headless browser for AI agents and web scraping
+  maintainers:
+    - dallin.hogenson@icloud.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: obscura
   visiblename: obscura
@@ -32,7 +43,7 @@
   subrepo: main
   binname: obscura
   visiblename: obscura
-  version: 0.2.7
+  version: 0.2.8
   origversion: null
   status: newest
   licenses:
