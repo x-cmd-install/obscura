@@ -38,22 +38,22 @@ x install obscura
 
 ## 流行度
 
-- **Star**: 39,549 · **Fork**: 3,207 · **开放 issue**: 765 · **贡献者**: 121
+- **Star**: 39,654 · **Fork**: 3,219 · **开放 issue**: 768 · **贡献者**: 121
 
 ## 累计统计
 
-- **发布数**: 22 · **已合并 PR**: 792 · **开放 PR**: 157 · **已关闭 issue**: 590 · **开放 issue**: 175 · **提交数**: 2005
+- **发布数**: 22 · **已合并 PR**: 792 · **开放 PR**: 158 · **已关闭 issue**: 590 · **开放 issue**: 178 · **提交数**: 2005
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 3 | 144 | 75 | 60 | 71 | 174 |
-| last60d | 2026-10-11 | 5 | 255 | 109 | 117 | 106 | 305 |
-| 90d | 2026-09-11 | 7 | 398 | 132 | 195 | 132 | 465 |
-| last180d | 2026-06-13 | 13 | 665 | 157 | 456 | 175 | 1204 |
-| 360d | 2025-12-15 | 22 | 792 | 157 | 590 | 175 | 1384 |
-| last720d | 2024-12-20 | 22 | 792 | 157 | 590 | 175 | 2005 |
+| 30d | 2026-11-11 | 3 | 140 | 75 | 53 | 65 | 174 |
+| last60d | 2026-10-12 | 5 | 252 | 107 | 116 | 106 | 305 |
+| 90d | 2026-09-12 | 7 | 387 | 133 | 192 | 135 | 465 |
+| last180d | 2026-06-14 | 13 | 665 | 158 | 455 | 178 | 1204 |
+| 360d | 2025-12-16 | 22 | 792 | 158 | 590 | 178 | 1384 |
+| last720d | 2024-12-21 | 22 | 792 | 158 | 590 | 178 | 2005 |
 
 ## Release 资产
 
@@ -82,15 +82,6 @@ x install obscura
 | [obscura-x86_64-windows.zip](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-windows.zip) | 69.5 MiB | `native/win/x64` |
 | [SHA256SUMS](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/SHA256SUMS) | 2.1 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/obscura) 上共有 **5** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.2.8` | ✅ latest |
-| Nix unstable | `0.2.2` | ⚠️ outdated |
-
 ## 改进这些数据
 
 obscura 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `obscura` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -100,4 +91,4 @@ obscura 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T15:16:23Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T15:36:26Z._

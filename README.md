@@ -38,22 +38,22 @@ Total: **268,708** lines of code across **472** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 39,549 · **Forks**: 3,207 · **Open issues**: 765 · **Contributors**: 121
+- **Stars**: 39,654 · **Forks**: 3,219 · **Open issues**: 768 · **Contributors**: 121
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 792 · **Open PRs**: 157 · **Closed issues**: 590 · **Open issues**: 175 · **Commits**: 2005
+- **Releases**: 22 · **Merged PRs**: 792 · **Open PRs**: 158 · **Closed issues**: 590 · **Open issues**: 178 · **Commits**: 2005
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 3 | 144 | 75 | 60 | 71 | 174 |
-| last60d | 2026-10-11 | 5 | 255 | 109 | 117 | 106 | 305 |
-| 90d | 2026-09-11 | 7 | 398 | 132 | 195 | 132 | 465 |
-| last180d | 2026-06-13 | 13 | 665 | 157 | 456 | 175 | 1204 |
-| 360d | 2025-12-15 | 22 | 792 | 157 | 590 | 175 | 1384 |
-| last720d | 2024-12-20 | 22 | 792 | 157 | 590 | 175 | 2005 |
+| 30d | 2026-11-11 | 3 | 140 | 75 | 53 | 65 | 174 |
+| last60d | 2026-10-12 | 5 | 252 | 107 | 116 | 106 | 305 |
+| 90d | 2026-09-12 | 7 | 387 | 133 | 192 | 135 | 465 |
+| last180d | 2026-06-14 | 13 | 665 | 158 | 455 | 178 | 1204 |
+| 360d | 2025-12-16 | 22 | 792 | 158 | 590 | 178 | 1384 |
+| last720d | 2024-12-21 | 22 | 792 | 158 | 590 | 178 | 2005 |
 
 ## Release assets
 
@@ -82,15 +82,6 @@ Total: **268,708** lines of code across **472** files in the top 5 languages.
 | [obscura-x86_64-windows.zip](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-windows.zip) | 69.5 MiB | `native/win/x64` |
 | [SHA256SUMS](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/SHA256SUMS) | 2.1 KiB | `other` |
 
-## Distribution status
-
-Reported by **5** distros on [repology.org](https://repology.org/project/obscura). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.2.8` | ✅ latest |
-| Nix unstable | `0.2.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for obscura lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `obscura` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +91,4 @@ Install metadata for obscura lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:16:22Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:36:25Z._
