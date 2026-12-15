@@ -13,7 +13,7 @@
 - repo: homebrew
   srcname: obscura
   visiblename: obscura
-  version: 0.2.8
+  version: 0.2.9
   origversion: null
   status: newest
   summary: Headless browser for AI agents and web scraping
@@ -43,7 +43,7 @@
   subrepo: main
   binname: obscura
   visiblename: obscura
-  version: 0.2.8
+  version: 0.2.9
   origversion: null
   status: newest
   licenses:
