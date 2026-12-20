@@ -14,11 +14,11 @@ x install obscura
 
 ## Code insight
 
-Total: **265,665** lines of code across **473** files in the top 5 languages.
+Total: **266,876** lines of code across **475** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 234,140 | 15,295 | 14,446 | 346 |
+| Rust | 235,351 | 15,747 | 14,514 | 348 |
 | JavaScript | 22,564 | 1,611 | 519 | 5 |
 | Python | 5,860 | 60 | 462 | 17 |
 | Html | 1,346 | 0 | 13 | 87 |
@@ -33,27 +33,27 @@ Total: **265,665** lines of code across **473** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.2.9` (2026-12-10)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-20
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 41,896 · **Forks**: 3,405 · **Open issues**: 794 · **Contributors**: 124
+- **Stars**: 42,108 · **Forks**: 3,424 · **Open issues**: 796 · **Contributors**: 126
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 812 · **Open PRs**: 209 · **Closed issues**: 596 · **Open issues**: 198 · **Commits**: 2049
+- **Releases**: 22 · **Merged PRs**: 819 · **Open PRs**: 205 · **Closed issues**: 601 · **Open issues**: 195 · **Commits**: 2070
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 2 | 118 | 102 | 41 | 63 | 142 |
-| last60d | 2026-10-20 | 4 | 235 | 153 | 112 | 120 | 285 |
-| 90d | 2026-09-20 | 7 | 377 | 178 | 166 | 151 | 458 |
-| last180d | 2026-06-22 | 13 | 675 | 209 | 455 | 198 | 1211 |
-| 360d | 2025-12-24 | 22 | 812 | 209 | 596 | 198 | 1408 |
-| last720d | 2024-12-29 | 22 | 812 | 209 | 596 | 198 | 2049 |
+| 30d | 2026-11-20 | 2 | 123 | 98 | 44 | 61 | 119 |
+| last60d | 2026-10-21 | 4 | 235 | 148 | 115 | 116 | 278 |
+| 90d | 2026-09-21 | 6 | 380 | 174 | 163 | 147 | 440 |
+| last180d | 2026-06-23 | 13 | 679 | 205 | 460 | 195 | 1197 |
+| 360d | 2025-12-25 | 22 | 819 | 205 | 601 | 195 | 1418 |
+| last720d | 2024-12-30 | 22 | 819 | 205 | 601 | 195 | 2070 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for obscura lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:39:50Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:45:03Z._
