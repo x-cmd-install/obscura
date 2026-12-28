@@ -14,13 +14,13 @@ x install obscura
 
 ## 代码洞察
 
-合计: **263,326** 行代码（覆盖前 5 种语言、共 **481** 个文件）。
+合计: **276,413** 行代码（覆盖前 5 种语言、共 **524** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 231,547 | 22,733 | 14,385 | 354 |
-| JavaScript | 22,818 | 1,630 | 521 | 5 |
-| Python | 5,860 | 60 | 462 | 17 |
+| Rust | 240,914 | 23,298 | 14,872 | 382 |
+| JavaScript | 24,644 | 1,744 | 561 | 11 |
+| Python | 7,257 | 81 | 603 | 26 |
 | Html | 1,346 | 0 | 13 | 87 |
 | Toml | 819 | 96 | 129 | 18 |
 
@@ -32,55 +32,56 @@ x install obscura
 
 ## 发布
 
-- **最新版本**: `v0.2.9` (2026-12-10)
-- **最近提交**: 2026-12-23
-- **Release 含资产**: 22 个
+- **最新版本**: `v0.3.0` (2026-12-27)
+- **最近提交**: 2026-12-27
+- **Release 含资产**: 23 个
 
 ## 流行度
 
-- **Star**: 44,530 · **Fork**: 3,605 · **开放 issue**: 835 · **贡献者**: 129
+- **Star**: 45,659 · **Fork**: 3,724 · **开放 issue**: 848 · **贡献者**: 131
 
 ## 累计统计
 
-- **发布数**: 22 · **已合并 PR**: 829 · **开放 PR**: 240 · **已关闭 issue**: 610 · **开放 issue**: 225 · **提交数**: 2087
+- **发布数**: 23 · **已合并 PR**: 829 · **开放 PR**: 261 · **已关闭 issue**: 612 · **开放 issue**: 236 · **提交数**: 2151
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 2 | 109 | 131 | 42 | 85 | 130 |
-| last60d | 2026-10-27 | 4 | 239 | 177 | 116 | 139 | 289 |
-| 90d | 2026-09-27 | 6 | 373 | 203 | 163 | 168 | 451 |
-| last180d | 2026-06-29 | 12 | 683 | 240 | 464 | 225 | 1208 |
-| 360d | 2025-12-31 | 22 | 829 | 240 | 610 | 225 | 1429 |
-| last720d | 2025-01-05 | 22 | 829 | 240 | 610 | 225 | 2087 |
+| 30d | 2026-11-28 | 3 | 106 | 149 | 43 | 95 | 154 |
+| last60d | 2026-10-29 | 5 | 233 | 198 | 113 | 147 | 325 |
+| 90d | 2026-09-29 | 7 | 371 | 224 | 164 | 179 | 445 |
+| last180d | 2026-07-01 | 13 | 678 | 261 | 459 | 236 | 1232 |
+| 360d | 2026-01-02 | 23 | 829 | 261 | 612 | 236 | 1493 |
+| last720d | 2025-01-07 | 23 | 829 | 261 | 612 | 236 | 2151 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [obscura-aarch64-linux-no-render-stealth.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-aarch64-linux-no-render-stealth.tar.gz) | 43.6 MiB | `native/linux/arm64` |
-| [obscura-aarch64-linux-no-render.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-aarch64-linux-no-render.tar.gz) | 40.5 MiB | `native/linux/arm64` |
-| [obscura-aarch64-linux-stealth.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-aarch64-linux-stealth.tar.gz) | 70.2 MiB | `native/linux/arm64` |
-| [obscura-aarch64-linux.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-aarch64-linux.tar.gz) | 67.1 MiB | `native/linux/arm64` |
-| [obscura-aarch64-macos-no-render-stealth.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-aarch64-macos-no-render-stealth.tar.gz) | 41.1 MiB | `native/darwin/arm64` |
-| [obscura-aarch64-macos-no-render.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-aarch64-macos-no-render.tar.gz) | 38.1 MiB | `native/darwin/arm64` |
-| [obscura-aarch64-macos-stealth.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-aarch64-macos-stealth.tar.gz) | 67.9 MiB | `native/darwin/arm64` |
-| [obscura-aarch64-macos.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-aarch64-macos.tar.gz) | 64.9 MiB | `native/darwin/arm64` |
-| [obscura-x86_64-linux-no-render-stealth.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-linux-no-render-stealth.tar.gz) | 45.3 MiB | `native/linux/x64` |
-| [obscura-x86_64-linux-no-render.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-linux-no-render.tar.gz) | 42.1 MiB | `native/linux/x64` |
-| [obscura-x86_64-linux-stealth.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-linux-stealth.tar.gz) | 72.4 MiB | `native/linux/x64` |
-| [obscura-x86_64-linux-webgl-preview.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-linux-webgl-preview.tar.gz) | 77.3 MiB | `native/linux/x64` |
-| [obscura-x86_64-linux.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-linux.tar.gz) | 69.1 MiB | `native/linux/x64` |
-| [obscura-x86_64-macos-no-render-stealth.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-macos-no-render-stealth.tar.gz) | 43.3 MiB | `native/darwin/x64` |
-| [obscura-x86_64-macos-no-render.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-macos-no-render.tar.gz) | 40.1 MiB | `native/darwin/x64` |
-| [obscura-x86_64-macos-stealth.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-macos-stealth.tar.gz) | 70.2 MiB | `native/darwin/x64` |
-| [obscura-x86_64-macos.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-macos.tar.gz) | 67.0 MiB | `native/darwin/x64` |
-| [obscura-x86_64-windows-no-render-stealth.zip](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-windows-no-render-stealth.zip) | 46.5 MiB | `native/win/x64` |
-| [obscura-x86_64-windows-no-render.zip](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-windows-no-render.zip) | 42.1 MiB | `native/win/x64` |
-| [obscura-x86_64-windows-stealth.zip](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-windows-stealth.zip) | 73.9 MiB | `native/win/x64` |
-| [obscura-x86_64-windows.zip](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/obscura-x86_64-windows.zip) | 69.5 MiB | `native/win/x64` |
-| [SHA256SUMS](https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.9/SHA256SUMS) | 2.1 KiB | `other` |
+| [obscura-aarch64-linux-no-render-stealth.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-aarch64-linux-no-render-stealth.tar.gz) | 43.7 MiB | `native/linux/arm64` |
+| [obscura-aarch64-linux-no-render.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-aarch64-linux-no-render.tar.gz) | 40.7 MiB | `native/linux/arm64` |
+| [obscura-aarch64-linux-stealth.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-aarch64-linux-stealth.tar.gz) | 70.5 MiB | `native/linux/arm64` |
+| [obscura-aarch64-linux.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-aarch64-linux.tar.gz) | 67.4 MiB | `native/linux/arm64` |
+| [obscura-aarch64-macos-no-render-stealth.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-aarch64-macos-no-render-stealth.tar.gz) | 41.2 MiB | `native/darwin/arm64` |
+| [obscura-aarch64-macos-no-render.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-aarch64-macos-no-render.tar.gz) | 38.3 MiB | `native/darwin/arm64` |
+| [obscura-aarch64-macos-stealth.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-aarch64-macos-stealth.tar.gz) | 68.1 MiB | `native/darwin/arm64` |
+| [obscura-aarch64-macos.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-aarch64-macos.tar.gz) | 65.2 MiB | `native/darwin/arm64` |
+| [obscura-v0.3.0-notices.zip](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-v0.3.0-notices.zip) | 4.7 MiB | `other` |
+| [obscura-x86_64-linux-no-render-stealth.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-x86_64-linux-no-render-stealth.tar.gz) | 45.5 MiB | `native/linux/x64` |
+| [obscura-x86_64-linux-no-render.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-x86_64-linux-no-render.tar.gz) | 42.3 MiB | `native/linux/x64` |
+| [obscura-x86_64-linux-stealth.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-x86_64-linux-stealth.tar.gz) | 72.7 MiB | `native/linux/x64` |
+| [obscura-x86_64-linux-webgl-preview.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-x86_64-linux-webgl-preview.tar.gz) | 77.6 MiB | `native/linux/x64` |
+| [obscura-x86_64-linux.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-x86_64-linux.tar.gz) | 69.4 MiB | `native/linux/x64` |
+| [obscura-x86_64-macos-no-render-stealth.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-x86_64-macos-no-render-stealth.tar.gz) | 43.5 MiB | `native/darwin/x64` |
+| [obscura-x86_64-macos-no-render.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-x86_64-macos-no-render.tar.gz) | 40.3 MiB | `native/darwin/x64` |
+| [obscura-x86_64-macos-stealth.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-x86_64-macos-stealth.tar.gz) | 70.5 MiB | `native/darwin/x64` |
+| [obscura-x86_64-macos.tar.gz](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-x86_64-macos.tar.gz) | 67.3 MiB | `native/darwin/x64` |
+| [obscura-x86_64-windows-no-render-stealth.zip](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-x86_64-windows-no-render-stealth.zip) | 46.7 MiB | `native/win/x64` |
+| [obscura-x86_64-windows-no-render.zip](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-x86_64-windows-no-render.zip) | 42.3 MiB | `native/win/x64` |
+| [obscura-x86_64-windows-stealth.zip](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-x86_64-windows-stealth.zip) | 74.2 MiB | `native/win/x64` |
+| [obscura-x86_64-windows.zip](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/obscura-x86_64-windows.zip) | 69.8 MiB | `native/win/x64` |
+| [SHA256SUMS](https://github.com/h4ckf0r0day/obscura/releases/download/v0.3.0/SHA256SUMS) | 2.1 KiB | `other` |
 
 ## 改进这些数据
 
@@ -91,4 +92,4 @@ obscura 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T06:27:47Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:13:26Z._
