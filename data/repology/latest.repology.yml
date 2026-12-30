@@ -13,7 +13,7 @@
 - repo: homebrew
   srcname: obscura
   visiblename: obscura
-  version: 0.2.9
+  version: 0.3.0
   origversion: null
   status: newest
   summary: Headless browser for AI agents and web scraping
@@ -31,7 +31,7 @@
 - repo: nix_unstable
   srcname: obscura
   visiblename: obscura
-  version: 0.2.2
+  version: 0.2.9
   origversion: null
   status: outdated
   summary: Headless browser for AI agents and web scraping
@@ -43,8 +43,20 @@
   subrepo: main
   binname: obscura
   visiblename: obscura
-  version: 0.2.9
+  version: 0.3.0
   origversion: null
   status: newest
   licenses:
     - Apache-2.0
+- repo: vaur
+  srcname: obscura
+  binname: obscura
+  visiblename: obscura
+  version: 0.1.1
+  origversion: 0.1.1-1
+  status: outdated
+  summary: Symmetric file encryption using Argon2-based passphrases
+  maintainers:
+    - jocke-l@aur
+  licenses:
+    - BSD
