@@ -1,0 +1,182 @@
+about:
+  description: "The headless browser for AI agents and web scraping"
+  license: Apache-2.0
+  homepage: https://obscura.sh
+  head: 5bafa46
+  archived: false
+  latestVersion: "v0.3.0"
+  latestRelease: "v0.3.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T06:56:16Z
+timeline:
+  created: 2026-04-13
+  lastCommit: 2026-12-31
+  lastVersion: 2026-12-27
+  lastRelease: 2026-12-27
+  lastPrerelease: 
+popularity:
+  star: 47758
+  watcher: 150
+  fork: 3937
+  release: 23
+  contributor: 131
+  pullRequest: 1324
+  issue: 905
+language:
+  Rust: 11365597
+  Python: 344283
+  JavaScript: 260562
+  HTML: 108460
+  C++: 18541
+  PowerShell: 11767
+  Shell: 4510
+  Dockerfile: 3146
+totalBytes: 12116866
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 2
+    mergedPR: 113
+    openPR: 193
+    closedIssue: 26
+    openIssue: 143
+    commit: 263
+  last60d:
+    since: 2026-11-03
+    release: 4
+    mergedPR: 248
+    openPR: 241
+    closedIssue: 99
+    openIssue: 197
+    commit: 434
+  last90d:
+    since: 2026-10-04
+    release: 7
+    mergedPR: 345
+    openPR: 274
+    closedIssue: 153
+    openIssue: 229
+    commit: 554
+  last180d:
+    since: 2026-07-06
+    release: 13
+    mergedPR: 710
+    openPR: 316
+    closedIssue: 456
+    openIssue: 292
+    commit: 1341
+  last360d:
+    since: 2026-01-07
+    release: 23
+    mergedPR: 865
+    openPR: 316
+    closedIssue: 613
+    openIssue: 292
+    commit: 1602
+  last720d:
+    since: 2025-01-12
+    release: 23
+    mergedPR: 865
+    openPR: 316
+    closedIssue: 613
+    openIssue: 292
+    commit: 2291
+total:
+  release: 23
+  mergedPR: 865
+  openPR: 316
+  closedIssue: 613
+  openIssue: 292
+  commit: 2291
+---
+path: /home/runner/.x-repo/github.com/h4ckf0r0day/obscura
+collectedAt: 2027-01-02T06:56:25Z
+loc:
+  Rust:
+    code: 258401
+    comments: 23942
+    blanks: 15515
+    files: 412
+  JavaScript:
+    code: 28762
+    comments: 1850
+    blanks: 613
+    files: 13
+  Python:
+    code: 7360
+    comments: 85
+    blanks: 613
+    files: 27
+  Html:
+    code: 1346
+    comments: 0
+    blanks: 13
+    files: 87
+  Toml:
+    code: 822
+    comments: 97
+    blanks: 129
+    files: 18
+  Json:
+    code: 509
+    comments: 0
+    blanks: 0
+    files: 2
+  Bitbake:
+    code: 274
+    comments: 5
+    blanks: 2
+    files: 1
+  PowerShell:
+    code: 214
+    comments: 9
+    blanks: 12
+    files: 2
+  Sh:
+    code: 132
+    comments: 4
+    blanks: 9
+    files: 2
+  Cpp:
+    code: 129
+    comments: 7
+    blanks: 11
+    files: 2
+  Autoconf:
+    code: 92
+    comments: 10
+    blanks: 7
+    files: 1
+  Svg:
+    code: 38
+    comments: 0
+    blanks: 0
+    files: 1
+  Dockerfile:
+    code: 36
+    comments: 22
+    blanks: 12
+    files: 1
+  Css:
+    code: 9
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 3946
+    blanks: 1413
+    files: 43
+  Text:
+    code: 0
+    comments: 3709
+    blanks: 40
+    files: 6
+total:
+  code: 300591
+  comments: 42878
+  blanks: 19157
+  files: 619
+---
+
+---
